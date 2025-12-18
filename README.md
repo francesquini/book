@@ -19,6 +19,6 @@ Available commands:
   list                     List current reservations.
   banner                   Prints a banner useful to inform users (during login)
                            about current reservations.
-  v  version                  Prints program version exits.
+  v  version               Prints program version exits.
 ```
 Do not forget to set `BOOK_RESERVATIONS_FILE` environment variable with the file name in which reservations will be written. Ensure all users have the right to read and write to this file.
